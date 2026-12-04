@@ -6,7 +6,7 @@
 
 A from-scratch subtractive synthesizer with 57 presets, a channel-rack step sequencer, a piano roll with real-song
 chord, melody and riff generators, a per-channel effects rack, a playlist arranger, and WAV export — all on the Web
-Audio API, in one ~180 KB page that works offline the moment it loads.
+Audio API, in one page that works offline the moment it loads.
 
 ## Get it
 
